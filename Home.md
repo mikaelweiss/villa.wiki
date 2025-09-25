@@ -1,8 +1,14 @@
 Welcome to the damage-report wiki!
 
-# Main parts of the app
+# Branch management basics
+```
+git switch -c person/branch-name
 
-- Auth
-- Backend/Database
-- Tenant front end
-- Manager front end
+git switch person/some-branch
+
+git branch
+
+git add .
+git commit -m "Added something"
+
+```
