@@ -19,7 +19,11 @@ git commit -m "Added something"
 git pull
 ```
 
+# Git Clients
+
 GitHub desktop
+
+LazyGit `brew install lazygit`
 
 # Changelog
 Any time you make a user facing change, add a line to the changelog. The changelog is meant to be user facing, and will often not be the same as the git commit messages. Make each line simple and easy to understand.
