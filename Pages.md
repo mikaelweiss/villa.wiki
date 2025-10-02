@@ -1,0 +1,8 @@
+- Tenant dashboard - **Isaac**
+- Tenant maintenance list - **Isaac**
+- Tenant add maintenance request - **Christian**
+- Manager add maintenance requests - **Christian**
+- Manager Dashboard - **John**
+- Manger full list of maintenance requests - **Mikael**
+- Manager edit maintenance requests status - **Mikael**
+- Login page - Micah
